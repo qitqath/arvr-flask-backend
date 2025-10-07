@@ -32,7 +32,7 @@ def preprocess_image(image_bytes, size):
 
 @app.route("/")
 def home():
-    return jsonify({"message": "🎉 AR/VR Flask Backend is Running!"})
+    return jsonify({"message": "AR/VR Flask Backend is Running!"})
 
 @app.route("/predict/gender", methods=["POST"])
 def predict_gender():
